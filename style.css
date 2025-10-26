@@ -1,0 +1,146 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+          }
+
+          body {
+            background: #f4f6f9;
+            padding: 20px;
+          }
+
+          h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+          }
+
+          form {
+            background: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+          }
+
+          form div {
+            margin-bottom: 15px;
+          }
+
+          label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+          }
+
+          input,
+          select {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 5px;
+          }
+
+          input[type="radio"] {
+            transform: scale(1.4);
+            cursor: pointer;
+            width: auto;
+            margin-right: 5px;
+            margin-left: 15px;
+          }
+
+          button {
+            background: #007bff;
+            color: #fff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+          }
+
+          button:hover {
+            background: #0056b3;
+          }
+
+          #clr {
+            display: block;
+            margin: 20px auto;
+            background: #dc3545;
+          }
+
+          #clr:hover {
+            background: #a71d2a;
+          }
+
+          /* Table Styling */
+          table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background: #fff;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+          }
+
+          th,
+          td {
+            padding: 12px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+          }
+
+          th {
+            background: #007bff;
+            color: white;
+          }
+
+          td button {
+            background: #dc3545;
+            padding: 5px 10px;
+          }
+
+          td button:hover {
+            background: #a71d2a;
+          }
+
+          /* Responsive */
+          @media (max-width: 768px) {
+            form {
+              padding: 15px;
+            }
+
+            table,
+            thead,
+            tbody,
+            th,
+            td,
+            tr {
+              display: block;
+            }
+
+            thead {
+              display: none;
+            }
+
+            tr {
+              margin-bottom: 15px;
+              border: 1px solid #ddd;
+              border-radius: 5px;
+              padding: 10px;
+              background: #bd1010;
+            }
+
+            td::before {
+              content: attr(data-label);
+              font-weight: bold;
+              flex: 1;
+              color: #333;
+            }
+
+            td:last-child {
+              justify-content: center;
+            }
+          }

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!DOCTYPE html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Student Form</title>
+        <link rel="stylesheet" href="style.css">
+      </head>
+      <body>
+        <h1>Student Form</h1>
+        <form id="studentform" action="">
+          <div>
+            <label for="">Name</label>
+            <input id="name" type="text" required />
+          </div>
+          <div>
+            <label for="">Age</label>
+            <input id="age" type="number" />
+          </div>
+          <div>
+            <label for="">Gender</label>
+            <input type="radio" name="gender" value="Male" />Male
+            <input type="radio" name="gender" value="Female" />Female
+            <input type="radio" name="gender" value="Other" />Other
+          </div>
+          <div>
+            <label for="">Phone</label>
+            <input id="phone" type="number" />
+          </div>
+          <div>
+            <label for="">Course</label>
+            <select name="" id="course">
+              <option value="javascript">Javascript</option>
+              <option value="python">Python</option>
+              <option value="react">React</option>
+              <option value="mern">MERN</option>
+            </select>
+          </div>
+          <div>
+            <label for="">Email</label>
+            <input id="mail" type="email" />
+          </div>
+          <button id="submit">Submit</button>
+        </form>
+
+        <table id="studenttable">
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Age</th>
+              <th>Gender</th>
+              <th>Phone</th>
+              <th>Course</th>
+              <th>Email</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody id="body"></tbody>
+        </table>
+
+        <button id="clr">Clear All</button>
+<script src="./script.js"></script>
+      </body>
+    </html>
+  </head>
+</html>
